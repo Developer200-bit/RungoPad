@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Rungopad/Rungopad.vcxproj" Id="8e3cb7a1-c31b-4659-8f0b-bb884d594114" />
+</Solution>
