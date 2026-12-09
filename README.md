@@ -25,22 +25,6 @@ Beyond standard text editing, RungoPad includes dedicated tools for scripting, a
 
 ---
 
-## Screenshots
-
-### Native Editor Interface
-![RungoPad Editor Interface](images/editor-interface.png)
-
-### RungoScript & Editor Overview
-![RungoPad Overview](images/Rungo.png)
-
-### Built-in Command Dictionary
-![RungoPad Command Dictionary](images/command-dictionary.png)
-
-### Multi-Language Selector
-![RungoPad Language Selector](images/language-selector.png)
-
----
-
 ## Technical Highlights
 * **Language & API:** Pure **C++** with direct **Win32 API** calls.
 * **Small Footprint:** Executable under **500 KB** with static compilation (`/MT`).
