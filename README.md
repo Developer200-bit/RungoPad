@@ -15,9 +15,9 @@ RungoPad covers all the everyday basics expected from a classic Windows text edi
 
 ---
 
-## What's New & Advanced Features (v1.1)
+## What's New & Advanced Features (v1.2)
 Beyond standard text editing, RungoPad includes dedicated tools for scripting, automation, and building executables:
-* **Real-Time Syntax Highlighting (New in v1.1):** Instant syntax highlighting directly in the editor while you type.
+* **Real-Time Syntax Highlighting (New in v1.2):** Instant syntax highlighting directly in the editor while you type.
 * **Multi-Language Interface Support (New in v1.1):** Switch UI languages using `.isl` localization files (including 18 language files in the repository).
 * **RungoScript (`.rungo`) & Built-in Command Dictionary:** Write scripts in RungoPad's custom scripting syntax and use the integrated command dictionary window (featuring commands like `var`, `criarfile`, `msgbox`, and `open`) with syntax details, descriptions, examples, and one-click insertion into your code.
 * **Program & Shortcut Launching (`open`):** Launch Windows programs and `.lnk` shortcuts directly from scripts, making it easy to automate app startups.
